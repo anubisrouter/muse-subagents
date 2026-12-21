@@ -18,7 +18,7 @@ O Muse continua no comando: ele planeja, decide e integra. Os sub-agentes fazem 
 - **Em paralelo.** Um pedido do Muse vira até 10 tarefas rodando ao mesmo tempo.
 - **Os limites do Muse rendem mais.** O modelo principal só faz o trabalho que precisa dele.
 - **Um segundo cérebro.** Outro modelo revisa o código do Muse ou dá uma segunda opinião quando ele trava.
-- **Grátis quando você quiser.** 45 modelos custam US$ 0 por chamada.
+- **Grátis quando você quiser.** 14 modelos custam US$ 0 por chamada.
 
 ---
 
@@ -110,7 +110,7 @@ Em vez de um nível, o Muse pode passar o ID de qualquer modelo do catálogo, qu
 
 ## Sub-agentes grátis (US$ 0)
 
-45 modelos custam **US$ 0 por chamada**. Servem bem para rascunhos, documentação, testes simples, traduções e resumos. O Muse os encontra com `list_models` e `"free"`, ou você indica um:
+14 modelos custam **US$ 0 por chamada**. Servem bem para rascunhos, documentação, testes simples, traduções e resumos. O Muse os encontra com `list_models` e `"free"`, ou você indica um:
 
 | ID do modelo | Bom para |
 |---|---|
