@@ -18,7 +18,7 @@ O Muse continua no comando: ele planeja, decide e integra. Os sub-agentes fazem 
 - **Em paralelo.** Um pedido do Muse vira até 10 tarefas rodando ao mesmo tempo.
 - **Os limites do Muse rendem mais.** O modelo principal só faz o trabalho que precisa dele.
 - **Um segundo cérebro.** Outro modelo revisa o código do Muse ou dá uma segunda opinião quando ele trava.
-- **Grátis quando você quiser.** 14 modelos custam US$ 0 por chamada.
+- **Grátis quando você quiser.** Alguns modelos custam US$ 0 por chamada.
 
 ---
 
@@ -95,7 +95,7 @@ O mesmo servidor funciona no Claude Code, no Cursor e em qualquer outro cliente 
 | `standard` | Claude Sonnet 5.5 | US$ 0,0225 | US$ 0,075 | 70% |
 | `max` | Claude Opus 5.5 | US$ 0,045 | US$ 0,15 | 70% |
 
-Em vez de um nível, o Muse pode passar o ID de qualquer modelo do catálogo, que tem mais de 160. Se o modelo padrão de um nível cair, a Anubis passa sozinha para o próximo. Chamada que falha não é cobrada.
+Em vez de um nível, o Muse pode passar o ID de qualquer modelo do catálogo. Se o modelo padrão de um nível cair, a Anubis passa sozinha para o próximo. Chamada que falha não é cobrada.
 
 ### Quanto custa na prática
 
@@ -110,7 +110,7 @@ Em vez de um nível, o Muse pode passar o ID de qualquer modelo do catálogo, qu
 
 ## Sub-agentes grátis (US$ 0)
 
-14 modelos custam **US$ 0 por chamada**. Servem bem para rascunhos, documentação, testes simples, traduções e resumos. O Muse os encontra com `list_models` e `"free"`, ou você indica um:
+Alguns modelos custam **US$ 0 por chamada**. Servem bem para rascunhos, documentação, testes simples, traduções e resumos. O Muse os encontra com `list_models` e `"free"`, ou você indica um:
 
 | ID do modelo | Bom para |
 |---|---|

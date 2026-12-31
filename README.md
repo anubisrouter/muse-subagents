@@ -18,7 +18,7 @@ Muse stays the lead: it plans, decides and integrates. The sub-agents do the rep
 - **Parallel.** One request from Muse becomes up to 10 tasks running at the same time.
 - **Your Muse limits last longer.** The main model only does the work that needs it.
 - **A second brain.** Another model reviews Muse's code or gives a second opinion when it's stuck.
-- **Free when you want.** 14 models cost $0 per call.
+- **Free when you want.** Some models cost $0 per call.
 
 ---
 
@@ -95,7 +95,7 @@ The same server also works in Claude Code, Cursor and any other MCP client.
 | `standard` | Claude Sonnet 5.5 | $0.0225 | $0.075 | 70% |
 | `max` | Claude Opus 5.5 | $0.045 | $0.15 | 70% |
 
-Instead of a tier, Muse can pass any model ID from the catalog of 160+ models. If a tier's default model is down, Anubis switches to the next one by itself. Failed calls are not billed.
+Instead of a tier, Muse can pass any model ID from the catalog. If a tier's default model is down, Anubis switches to the next one by itself. Failed calls are not billed.
 
 ### What it costs in practice
 
@@ -110,7 +110,7 @@ Instead of a tier, Muse can pass any model ID from the catalog of 160+ models. I
 
 ## Free sub-agents ($0)
 
-14 models cost **$0 per call**. They are good for drafts, docs, simple tests, translations and summaries. Muse finds them with `list_models` and `"free"`, or you name one:
+Some models cost **$0 per call**. They are good for drafts, docs, simple tests, translations and summaries. Muse finds them with `list_models` and `"free"`, or you name one:
 
 | Model ID | Good for |
 |---|---|
